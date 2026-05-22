@@ -159,9 +159,7 @@ https://github.com/stepmat/Best_Agent_Identification_GGP
 git clone https://github.com/stepmat/Best_Agent_Identification_GGP.git \
     Best_Agent_Identification_GGP_upstream
 
-# Copy only the Python module (the one in this repo is the version used in the thesis)
-# The copy already in Best_Agent_Identification_GGP/BestAgentIdentification.py is correct.
-# You do NOT need to replace it.
+# last commit when used : https://github.com/stepmat/Best_Agent_Identification_GGP/commit/c86ec9470ddcd4703a8f7ca52de70c8e76f9a9e6
 ```
 
 > **Important:** The `BestAgentIdentification.py` already present in this repo is the exact version used for the thesis experiments. **Do not replace it** with a newer version from the upstream repo — the API may have changed. Only clone the upstream repo to obtain the `datasets/` folder.
